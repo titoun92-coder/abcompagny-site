@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cultiver le maïs : quand semer, planter et récolter | PermaFarmer</title>
-<meta name="description" content="Maïs au potager : calendrier de semis, de plantation et de récolte, espacements et associations. Le maïs se sème en pleine terre quand le sol est chaud.">
+<title>Cultiver le maïs : calendrier, sol, gestes et maladies | PermaFarmer</title>
+<meta name="description" content="Maïs doux au potager : quand semer et récolter, exposition, sol, arrosage, gestes clés et soucis courants (pyrale du maïs, manque de pollinisation).">
 <link rel="canonical" href="https://abcompagny.fr/permafarmer/plantes/mais/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="PermaFarmer">
-<meta property="og:title" content="Cultiver le maïs : quand semer, planter et récolter | PermaFarmer">
-<meta property="og:description" content="Maïs au potager : calendrier de semis, de plantation et de récolte, espacements et associations. Le maïs se sème en pleine terre quand le sol est chaud.">
+<meta property="og:title" content="Cultiver le maïs : calendrier, sol, gestes et maladies | PermaFarmer">
+<meta property="og:description" content="Maïs doux au potager : quand semer et récolter, exposition, sol, arrosage, gestes clés et soucis courants (pyrale du maïs, manque de pollinisation).">
 <meta property="og:url" content="https://abcompagny.fr/permafarmer/plantes/mais/">
+<meta property="og:image" content="https://abcompagny.fr/permafarmer/img/plantes/mais.webp">
 <meta name="theme-color" content="#3E6B4F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -214,9 +215,40 @@ ul.crops a{text-decoration:none;font-weight:500}
 .grid.grid-2{grid-template-columns:repeat(2,1fr)}
 @media (max-width:860px){.grid.grid-2{grid-template-columns:1fr}}
 
+
+/* Fiches détaillées (déc. 2026) */
+.fiche-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.photo{margin:0}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;border:1px solid var(--bordure);background:var(--coquille)}
+.photo figcaption{font-size:.75rem;color:var(--ecorce);margin-top:8px;line-height:1.4}
+.photo figcaption a{color:var(--ecorce)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-size:.82rem;font-weight:500;color:var(--humus);background:var(--coquille);border:1px solid var(--bordure);border-radius:999px;padding:4px 12px}
+.tag.gel{border-color:#9FB8C8}
+.latin{font-style:italic;color:var(--ecorce);margin:-.2em 0 .8em}
+.quand{margin-top:18px;max-width:760px}
+.quand p{color:var(--ecorce)}
+.quand strong{color:var(--humus)}
+ol.gestes{list-style:none;counter-reset:g;padding:0;margin:18px 0 0;max-width:820px}
+ol.gestes li{counter-increment:g;position:relative;padding:14px 0 14px 52px;border-top:1px solid var(--bordure)}
+ol.gestes li::before{content:counter(g);position:absolute;left:0;top:12px;width:34px;height:34px;border-radius:50%;background:rgba(157,190,141,.35);color:var(--sauge);font-family:"Fraunces",Georgia,serif;font-weight:600;display:grid;place-items:center}
+ol.gestes .q{display:block;color:var(--ecorce);font-size:.92rem;margin-top:2px}
+.pbs details summary{align-items:baseline}
+.pbs .typ{font-size:.72rem;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--ecorce);margin-left:8px}
+.pbs h4{font-size:.95rem;margin:14px 0 4px;font-family:"Albert Sans",sans-serif;font-weight:600}
+.pbs ul{margin:0;padding-left:20px;color:var(--ecorce)}
+.pbs ul li{margin:2px 0}
+.pbs .persiste{font-size:.9rem;color:var(--terre);margin-top:12px}
+.alerte{margin-top:22px;padding:18px 22px;border-left:4px solid var(--terre);background:var(--coquille);border-radius:0 12px 12px 0;max-width:820px}
+.alerte h3{font-size:1.05rem;color:var(--terre)}
+.alerte p,.alerte li{color:var(--humus);font-size:.95rem}
+.alerte ul{margin:0;padding-left:20px}
+ul.prec{margin:8px 0 0;padding-left:20px;color:var(--ecorce);max-width:820px}
+.card p.small{font-size:.95rem}
+@media (max-width:860px){.fiche-hero{grid-template-columns:1fr;gap:24px}}
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PermaFarmer", "item": "https://abcompagny.fr/permafarmer/"}, {"@type": "ListItem", "position": 2, "name": "Fiches plantes", "item": "https://abcompagny.fr/permafarmer/plantes/"}, {"@type": "ListItem", "position": 3, "name": "Maïs", "item": "https://abcompagny.fr/permafarmer/plantes/mais/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quand semer le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "D'après le calendrier de PermaFarmer, le maïs se sème en mai et juin, selon la méthode (au chaud, sous abri ou en pleine terre) et votre région."}}, {"@type": "Question", "name": "Quand récolter le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "La récolte a lieu de juillet à septembre."}}, {"@type": "Question", "name": "Quel espacement pour le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "Comptez 30–40 cm entre les pieds sur le rang et 50–70 cm entre les rangs."}}]}]</script>
-<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#3E6B4F"></head>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PermaFarmer", "item": "https://abcompagny.fr/permafarmer/"}, {"@type": "ListItem", "position": 2, "name": "Fiches plantes", "item": "https://abcompagny.fr/permafarmer/plantes/"}, {"@type": "ListItem", "position": 3, "name": "Maïs doux", "item": "https://abcompagny.fr/permafarmer/plantes/mais/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quand semer le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "D'après le calendrier de PermaFarmer, le maïs se sème en mai et juin, selon la méthode (au chaud, sous abri ou en pleine terre) et votre région."}}, {"@type": "Question", "name": "Quand récolter le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "La récolte a lieu de juillet à septembre."}}, {"@type": "Question", "name": "Quel espacement pour le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "Comptez 30–40 cm entre les pieds sur le rang et 50–70 cm entre les rangs."}}, {"@type": "Question", "name": "Quelle exposition et quel sol pour le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "Plein soleil, dans un emplacement chaud et abrité des vents violents. Sol profond, léger, frais et riche en humus. Le maïs est exigeant en eau et en éléments nutritifs ; évitez les sols compactés et engorgés."}}, {"@type": "Question", "name": "Quelles maladies et quels ravageurs touchent le maïs ?", "acceptedAnswer": {"@type": "Answer", "text": "Les plus courants : Pyrale du maïs, Manque de pollinisation."}}]}]</script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head>
 <body>
 <header class="top">
   <div class="wrap">
@@ -230,28 +262,38 @@ ul.crops a{text-decoration:none;font-weight:500}
 </header>
 <main>
 <section class="hero" style="padding-bottom:24px">
-  <div class="wrap" style="max-width:1000px">
-    <span class="eyebrow"><a href="/permafarmer/plantes/">Fiches plantes</a> · famille des poacées (graminées)</span>
-    <h1>Cultiver le maïs</h1>
-    <p class="lead">Le maïs se sème en pleine terre quand le sol est chaud. Plantez-le en carré plutôt qu&#x27;en ligne : la pollinisation se fait par le vent.</p>
+  <div class="wrap fiche-hero" style="max-width:1000px">
+    <div>
+      <span class="eyebrow"><a href="/permafarmer/plantes/">Fiches plantes</a> · famille des poacées (graminées)</span>
+      <h1>Cultiver le maïs</h1>
+      <p class="latin">Zea mays convar. saccharata</p>
+      <p class="lead">Le maïs se sème en pleine terre quand le sol est chaud. Plantez-le en carré plutôt qu&#x27;en ligne : la pollinisation se fait par le vent.</p>
+      <div class="tags"><span class="tag">Légume</span><span class="tag">Facile</span><span class="tag gel">Craint le gel</span></div>
+    </div>
+    <figure class="photo"><img src="/permafarmer/img/plantes/mais.webp" width="960" height="640" alt="Épis de maïs doux" loading="eager"><figcaption>Épis de maïs doux. Photo : Forest &amp; Kim Starr, <a href="https://creativecommons.org/licenses/by/3.0/us/deed.fr" rel="noopener license">CC BY 3.0 US</a>, <a href="https://commons.wikimedia.org/wiki/File:Starr-120625-7605-Zea_mays-Ilini_Xtra_Sweet_secondary_ears-Olinda-Maui_(24554864974).jpg" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>
   </div>
 </section>
 <section style="padding-top:8px">
   <div class="wrap" style="max-width:1000px">
     <h2>Le calendrier de culture</h2>
     <div class="frise-wrap"><table class="frise"><thead><tr><th></th><th scope="col" title="janvier">J</th><th scope="col" title="février">F</th><th scope="col" title="mars">M</th><th scope="col" title="avril">A</th><th scope="col" title="mai">M</th><th scope="col" title="juin">J</th><th scope="col" title="juillet">J</th><th scope="col" title="août">A</th><th scope="col" title="septembre">S</th><th scope="col" title="octobre">O</th><th scope="col" title="novembre">N</th><th scope="col" title="décembre">D</th></tr></thead><tbody><tr class="op-plein_champ"><th scope="row">Semis en pleine terre</th><td class="" title="janvier"></td><td class="" title="février"></td><td class="" title="mars"></td><td class="" title="avril"></td><td class="on" title="mai"></td><td class="on" title="juin"></td><td class="" title="juillet"></td><td class="" title="août"></td><td class="" title="septembre"></td><td class="" title="octobre"></td><td class="" title="novembre"></td><td class="" title="décembre"></td></tr><tr class="op-recolte"><th scope="row">Récolte</th><td class="" title="janvier"></td><td class="" title="février"></td><td class="" title="mars"></td><td class="" title="avril"></td><td class="" title="mai"></td><td class="" title="juin"></td><td class="on" title="juillet"></td><td class="on" title="août"></td><td class="on" title="septembre"></td><td class="" title="octobre"></td><td class="" title="novembre"></td><td class="" title="décembre"></td></tr></tbody></table></div><p class="legende"><span class="sw on"></span> tout le mois <span class="sw half"></span> début ou fin de période</p>
-    <div class="cal-grid" style="margin-top:36px"><div class="card"><h3>Espacement</h3><p><strong>30–40 cm</strong> entre les pieds sur le rang<br><strong>50–70 cm</strong> entre les rangs</p></div><div class="card"><h3>Famille</h3><p>Poacées (graminées). Évitez de cultiver deux années de suite des plantes de la même famille au même endroit : elles partagent les mêmes maladies.</p></div><div class="card"><h3>Associations</h3><ul class="assoc"><li><strong>✓ Haricot grimpant et courge</strong> : le trio des « trois sœurs » : le maïs sert de tuteur, le haricot fixe l&#x27;azote, la courge couvre le sol.</li></ul></div></div>
+    <div class="quand"><p><strong>Le bon moment.</strong> Semez directement en place lorsque le sol est suffisamment réchauffé, autour de 12 °C, à environ 3 cm de profondeur. Semez en blocs de plusieurs rangs plutôt qu&#x27;en une seule ligne afin de favoriser la pollinisation par le vent. Espacez les rangs d&#x27;environ 70 cm et éclaircissez à 20-25 cm sur le rang. Un semis en godets est possible pour anticiper la culture ; installez les plants jeunes sans perturber les racines.</p><p><strong>Selon votre région.</strong> La SNHF indique une période de semis d&#x27;avril à juin en sol réchauffé. Les récoltes interviennent généralement 80 à 120 jours après le semis selon la variété et les conditions. La pollinisation croisée entre variétés peut modifier les caractéristiques des grains.</p></div>
+    <h2 style="margin-top:48px">Exposition, sol et arrosage</h2>
+    <div class="cal-grid"><div class="card"><h3>Exposition</h3><p class="small">Plein soleil, dans un emplacement chaud et abrité des vents violents.</p></div><div class="card"><h3>Sol</h3><p class="small">Sol profond, léger, frais et riche en humus. Le maïs est exigeant en eau et en éléments nutritifs ; évitez les sols compactés et engorgés.</p></div><div class="card"><h3>Arrosage</h3><p class="small">Maintenez une humidité régulière, particulièrement autour de la floraison et du remplissage des grains. Arrosez au pied en période sèche et paillez pour limiter l&#x27;évaporation.</p></div></div>
+    <div class="cal-grid" style="margin-top:18px"><div class="card"><h3>Espacement</h3><p><strong>30–40 cm</strong> entre les pieds sur le rang<br><strong>50–70 cm</strong> entre les rangs</p></div><div class="card"><h3>Rotation</h3><p class="small">Poacées (graminées). Évitez de cultiver deux années de suite des plantes de la même famille au même endroit : elles partagent les mêmes maladies. Revenez au même endroit au bout de 4 ans au moins.</p></div><div class="card"><h3>Associations</h3><ul class="assoc"><li><strong>✓ Haricot grimpant et courge</strong> : le trio des « trois sœurs » : le maïs sert de tuteur, le haricot fixe l&#x27;azote, la courge couvre le sol.</li><li><strong>Bons voisins</strong> : <a href="/permafarmer/plantes/haricot/">Haricot</a>.</li></ul></div></div>
     <p class="intro" style="margin-top:28px">Voir ce qu'il y a d'autre à semer en <a href="/permafarmer/que-semer/mai/">mai</a> · <a href="/permafarmer/que-semer/juin/">juin</a>.</p>
-    <h2 style="margin-top:40px">En bref</h2>
-    <div class="faq"><details><summary>Quand semer le maïs ?</summary><p>D&#x27;après le calendrier de PermaFarmer, le maïs se sème en mai et juin, selon la méthode (au chaud, sous abri ou en pleine terre) et votre région.</p></details><details><summary>Quand récolter le maïs ?</summary><p>La récolte a lieu de juillet à septembre.</p></details><details><summary>Quel espacement pour le maïs ?</summary><p>Comptez 30–40 cm entre les pieds sur le rang et 50–70 cm entre les rangs.</p></details></div>
+    <h2 style="margin-top:48px">Les gestes clés</h2><ol class="gestes"><li>Semer en blocs de plusieurs rangs pour faciliter la pollinisation par le vent.<span class="q">D&#x27;avril à juin, lorsque le sol est réchauffé.</span></li><li>Éclaircir les semis pour conserver des plants régulièrement espacés.<span class="q">Après la levée, lorsque les plantules sont suffisamment développées.</span></li><li>Biner superficiellement puis butter les plants pour améliorer leur ancrage.<span class="q">Lorsque les plants approchent 30 cm de hauteur.</span></li><li>Maintenir une humidité régulière, en particulier à la floraison et pendant le remplissage des épis.<span class="q">Pendant toute la culture, avec une vigilance accrue en période sèche.</span></li><li>Récolter les épis lorsque les grains sont développés et libèrent un jus laiteux lorsqu&#x27;on les écrase.<span class="q">Environ 80 à 120 jours après le semis, selon variété et climat.</span></li></ol>
+    <h2 style="margin-top:48px">Maladies, ravageurs et soucis courants</h2><div class="faq pbs"><details><summary><span>Pyrale du maïs (Ostrinia nubilalis)<span class=typ>Ravageur</span></span></summary><h4>Ce qu'on observe</h4><ul><li>Galeries creusées dans les tiges, les pédoncules ou les épis.</li><li>Tiges fragilisées pouvant se casser et grains altérés.</li></ul><h4>À ne pas confondre avec</h4><ul><li>Casse due au vent.</li><li>Dégâts d&#x27;oiseaux sur les épis.</li></ul><h4>Prévenir</h4><ul><li>Observer les tiges et les épis pendant la croissance.</li><li>Évacuer ou gérer les résidus de culture infestés sans les disperser.</li><li>Respecter une rotation et éviter les successions répétées de maïs.</li></ul></details><details><summary><span>Manque de pollinisation<span class=typ>Trouble de culture</span></span></summary><h4>Ce qu'on observe</h4><ul><li>Épis présentant des zones sans grains.</li><li>Grains absents ou irrégulièrement répartis sur l&#x27;épi.</li></ul><h4>À ne pas confondre avec</h4><ul><li>Dégâts d&#x27;insectes sur les grains.</li><li>Défaut de remplissage lié à un stress hydrique.</li></ul><h4>Prévenir</h4><ul><li>Cultiver plusieurs rangs regroupés pour favoriser le transport du pollen.</li><li>Éviter de disperser les plants en rangs isolés.</li><li>Maintenir une alimentation en eau régulière autour de la floraison.</li></ul></details></div>
+    <h2 style="margin-top:48px">À la récolte et en cuisine</h2><div class="quand"><p><strong>Ce qui se mange :</strong> grains frais de l&#x27;épi immature.</p><ul class="prec"><li>Consommer rapidement après récolte ou conserver au froid, car les sucres se transforment progressivement en amidon.</li><li>Retirer les spathes et les soies, puis cuire les épis selon la préparation souhaitée.</li><li>Ne pas confondre le maïs doux récolté jeune avec le maïs destiné à la récolte de grains secs.</li></ul></div>
+    <h2 style="margin-top:48px">En bref</h2>
+    <div class="faq"><details><summary>Quand semer le maïs ?</summary><p>D&#x27;après le calendrier de PermaFarmer, le maïs se sème en mai et juin, selon la méthode (au chaud, sous abri ou en pleine terre) et votre région.</p></details><details><summary>Quand récolter le maïs ?</summary><p>La récolte a lieu de juillet à septembre.</p></details><details><summary>Quel espacement pour le maïs ?</summary><p>Comptez 30–40 cm entre les pieds sur le rang et 50–70 cm entre les rangs.</p></details><details><summary>Quelle exposition et quel sol pour le maïs ?</summary><p>Plein soleil, dans un emplacement chaud et abrité des vents violents. Sol profond, léger, frais et riche en humus. Le maïs est exigeant en eau et en éléments nutritifs ; évitez les sols compactés et engorgés.</p></details><details><summary>Quelles maladies et quels ravageurs touchent le maïs ?</summary><p>Les plus courants : Pyrale du maïs, Manque de pollinisation.</p></details></div>
     <nav class="month-nav" aria-label="Navigation"><a href="/permafarmer/plantes/">← Toutes les fiches</a><a href="/permafarmer/que-semer/">Calendrier mois par mois →</a></nav>
   </div>
 </section>
-
 <section class="cta">
   <div class="wrap">
-    <h2>Un calendrier qui s'adapte à chez vous.</h2>
-    <p class="intro" style="margin:0 auto 6px">Dans l'application PermaFarmer, le calendrier tient compte de votre commune, de votre météo et de ce que vous cultivez déjà.</p>
+    <h2>Le bon geste, au bon moment, chez vous.</h2>
+    <p class="intro" style="margin:0 auto 6px">Cette fiche donne des repères pour la France entière. L'application PermaFarmer date vos semis et vos récoltes selon votre commune et votre météo, vous envoie un rappel la veille, et reconnaît une plante en une photo. Gratuitement.</p>
     <div class="actions">
       <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.permaroots.permaroots" rel="noopener">Télécharger sur Google Play</a>
       <a class="btn btn-primary" href="https://apps.apple.com/fr/app/permafarmer-potager-semis/id6837992199" rel="noopener">Télécharger sur l'App Store</a>
@@ -263,6 +305,7 @@ ul.crops a{text-decoration:none;font-weight:500}
   <div class="wrap">
     <div>PermaFarmer est éditée par <a href="/">ABCompagny</a>.</div>
     <div>
+      <a href="/permafarmer/plantes/">Fiches plantes</a>
       <a href="/permafarmer/que-semer/">Calendrier des semis</a>
       <a href="/mentions-legales/">Mentions légales</a>
       <a href="mailto:contact@abcompagny.fr">contact@abcompagny.fr</a>
